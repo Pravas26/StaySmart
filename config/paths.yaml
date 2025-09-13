@@ -1,0 +1,8 @@
+# config/paths.yaml
+
+raw_data: data/raw/Airbnb_Data.csv
+processed_data: data/processed/airbnb_processed.csv
+feature_data: data/processed/airbnb_features.csv
+model_dir: models/
+figures_dir: reports/figures/
+logs_dir: logs/

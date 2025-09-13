@@ -1,0 +1,16 @@
+2025-09-11 11:03:56,135 - INFO - Pipeline started
+2025-09-11 11:03:57,393 - INFO - Raw data loaded
+2025-09-11 11:04:01,443 - INFO - Preprocessed data saved to data/processed/airbnb_processed.csv
+2025-09-11 11:04:04,177 - INFO - Feature-engineered data saved to data/processed/airbnb_features.csv
+2025-09-11 11:07:31,045 - INFO - Pipeline started
+2025-09-11 11:07:32,133 - INFO - Raw data loaded
+2025-09-11 11:07:36,104 - INFO - Preprocessed data saved to data/processed/airbnb_processed.csv
+2025-09-11 11:07:39,011 - INFO - Feature-engineered data saved to data/processed/airbnb_features.csv
+2025-09-11 11:09:03,115 - INFO - Pipeline started
+2025-09-11 11:09:04,316 - INFO - Raw data loaded
+2025-09-11 11:09:08,323 - INFO - Preprocessed data saved to data/processed/airbnb_processed.csv
+2025-09-11 11:09:11,215 - INFO - Feature-engineered data saved to data/processed/airbnb_features.csv
+2025-09-11 11:11:58,137 - INFO - Pipeline started
+2025-09-11 11:11:59,265 - INFO - Raw data loaded
+2025-09-11 11:12:03,107 - INFO - Preprocessed data saved to data/processed/airbnb_processed.csv
+2025-09-11 11:12:05,823 - INFO - Feature-engineered data saved to data/processed/airbnb_features.csv

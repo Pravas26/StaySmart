@@ -1,0 +1,31 @@
+# config/params.yaml
+
+data:
+  raw_path: "data/raw/Airbnb_Data.csv"
+  processed_path: "data/processed/airbnb_processed.csv"
+  features_path: "data/processed/airbnb_features.csv"
+
+preprocessing:
+  top_amenities: 10
+  numeric_cols: ['accommodates', 'beds', 'bathrooms', 'bedrooms', 'price', 'log_price']
+  categorical_cols: ['property_type', 'room_type', 'neighbourhood', 'zipcode']
+
+model:
+  test_size: 0.2
+  random_state: 42
+  linear_regression: {}
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+  xgboost:
+    n_estimators: 100
+    max_depth: 5
+    learning_rate: 0.1
+
+demand_simulation:
+  price_bins: 20
+
+rl_agent:
+  learning_rate: 0.1
+  discount_factor: 0.95
+  n_episodes: 500
